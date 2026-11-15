@@ -152,8 +152,6 @@ p { text-wrap: pretty; }
 .buchung .btn { margin-top: 1.25rem; }
 .buchung .klein { margin-top: 1rem; font-size: .95rem; }
 .buchung .klein a { text-underline-offset: 3px; }
-.calendly-box { margin-top: 1rem; min-height: 40rem; }
-.calendly-box .calendly-inline-widget { width: 100%; min-width: 20rem; height: 52rem; }
 @media (min-width: 60rem) { .kontakt-raster { grid-template-columns: .8fr 1.2fr; gap: 5rem; align-items: start; } }
 
 /* ---------- Fußzeile ---------- */

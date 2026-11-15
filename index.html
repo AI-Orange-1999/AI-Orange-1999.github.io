@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Massage in Oberzent – Sinnesquelle | Nicole Ihrig</title>
-    <meta name="description" content="Sinnesquelle von Nicole Ihrig in Oberzent: Massagen, Hot Stone, Lomi Lomi Nui, Maderotherapie und mehr. Termin online buchen oder telefonisch vereinbaren.">
+    <meta name="description" content="Sinnesquelle von Nicole Ihrig in Oberzent: Massagen, Hot Stone, Lomi Lomi Nui, Maderotherapie und mehr. Termin per WhatsApp oder telefonisch vereinbaren.">
     <link rel="canonical" href="https://sinnesquelle.de/">
     <meta name="theme-color" content="#1f3329">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -152,12 +152,10 @@
                 </div>
 
                 <div class="buchung" id="buchung">
-                    <h3>Termin online buchen</h3>
-                    <div id="kalender">
-                        <p>Der Buchungskalender kommt von Calendly (USA). Er wird erst geladen, wenn du auf den Button klickst. Dabei werden Daten an Calendly übertragen. Details stehen in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
-                        <button class="btn btn-tanne" type="button" id="kalender-laden">Kalender laden</button>
-                    </div>
-                    <p class="klein">Lieber direkt auf der Anbieterseite? <a href="https://calendly.com/sinnesquelle" rel="noopener">Kalender bei Calendly öffnen</a></p>
+                    <h3>Termin buchen</h3>
+                    <p>Schreib mir einfach per WhatsApp, welche Behandlung du dir wünschst und wann es dir passt. Ich melde mich schnellstmöglich mit einem Terminvorschlag.</p>
+                    <a class="btn btn-tanne" href="https://wa.me/491743343478" rel="noopener">Termin per WhatsApp anfragen</a>
+                    <p class="klein">Lieber telefonisch? <a href="tel:+491743343478">+49 174 3343478</a></p>
                 </div>
             </div>
         </section>
@@ -173,17 +171,5 @@
         </div>
     </footer>
 
-    <script>
-        // Calendly wird erst nach Klick geladen (vorher keine Verbindung zu Calendly).
-        document.getElementById('kalender-laden').addEventListener('click', function () {
-            var box = document.getElementById('kalender');
-            box.className = 'calendly-box';
-            box.innerHTML = '<div class="calendly-inline-widget" data-url="https://calendly.com/sinnesquelle?background_color=fbfcf9&text_color=22302a"></div>';
-            var s = document.createElement('script');
-            s.src = 'https://assets.calendly.com/assets/external/widget.js';
-            s.async = true;
-            document.body.appendChild(s);
-        });
-    </script>
 </body>
 </html>
